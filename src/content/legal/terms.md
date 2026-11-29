@@ -46,6 +46,19 @@ The scope of work in your signed authorization describes the services we have ag
 
 The Restoration Group operates as a licensed contractor under New Jersey state regulations. Our liability is limited to the services described in your signed Work Authorization. We are not responsible for pre-existing conditions, damage caused by delays in reporting a loss, or outcomes resulting from incomplete disclosure of known hazards at the property. Nothing in these terms limits rights you may have under applicable New Jersey law.
 
+## SMS / Text Messaging Terms
+
+The Restoration Group runs a customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** The Restoration Group customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (844) 808-8838 or email office@restorationgroups.com.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).
+
 ## Dispute Resolution
 
 If a dispute arises from services rendered, we ask that you contact us first at (844) 808-8838 so we have the opportunity to resolve it directly. If a resolution cannot be reached, disputes will be governed by the laws of the State of New Jersey, and any legal proceedings will take place in Union County, NJ.

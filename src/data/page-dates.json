@@ -1,6 +1,6 @@
 {
  "/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-11"
  },
  "/about/": {
@@ -24,7 +24,7 @@
   "published": "2026-10-10"
  },
  "/blog/best-flood-damage-cleanup-company-fair-lawn-nj/": {
-  "modified": "2026-11-27",
+  "modified": "2026-12-04",
   "published": "2026-10-22"
  },
  "/blog/best-sewage-cleanup-company-fair-lawn-nj/": {
@@ -36,11 +36,11 @@
   "published": "2026-10-15"
  },
  "/blog/best-water-damage-restoration-company-in-fair-lawn-nj/": {
-  "modified": "2026-11-27",
+  "modified": "2026-12-04",
   "published": "2026-10-28"
  },
  "/blog/best-water-damage-restoration-company-in-kenilworth-nj/": {
-  "modified": "2026-11-27",
+  "modified": "2026-12-04",
   "published": "2026-07-27"
  },
  "/blog/biohazard-cleanup-cost-fair-lawn-nj/": {
@@ -142,6 +142,10 @@
  "/blog/signs-of-hidden-mold/": {
   "modified": "2026-11-14",
   "published": "2026-06-27"
+ },
+ "/blog/smoke-damage-from-neighbors-fire-fair-lawn-nj/": {
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
  },
  "/blog/smoke-damage-restoration-cost-fair-lawn-nj/": {
   "modified": "2026-11-30",
@@ -300,7 +304,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/bayonne-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/bayonne-nj/odor-removal/": {
@@ -372,7 +376,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/bloomfield-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/bloomfield-nj/odor-removal/": {
@@ -444,7 +448,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/bridgewater-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/bridgewater-nj/odor-removal/": {
@@ -516,7 +520,7 @@
   "published": "2026-07-11"
  },
  "/service-areas/brooklyn-ny/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-11"
  },
  "/service-areas/brooklyn-ny/odor-removal/": {
@@ -604,7 +608,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/clark-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/clark-nj/odor-removal/": {
@@ -676,7 +680,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/clifton-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/clifton-nj/odor-removal/": {
@@ -756,7 +760,7 @@
   "published": "2026-07-11"
  },
  "/service-areas/cranford-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-11"
  },
  "/service-areas/cranford-nj/odor-removal/": {
@@ -828,7 +832,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/east-brunswick-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/east-brunswick-nj/odor-removal/": {
@@ -900,7 +904,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/east-orange-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/east-orange-nj/odor-removal/": {
@@ -972,7 +976,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/edison-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/edison-nj/odor-removal/": {
@@ -1044,7 +1048,7 @@
   "published": "2026-07-11"
  },
  "/service-areas/elizabeth-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-11"
  },
  "/service-areas/elizabeth-nj/odor-removal/": {
@@ -1116,7 +1120,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/englewood-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/englewood-nj/odor-removal/": {
@@ -1192,7 +1196,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/fort-lee-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/fort-lee-nj/odor-removal/": {
@@ -1264,7 +1268,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/garfield-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/garfield-nj/odor-removal/": {
@@ -1336,7 +1340,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/hackensack-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/hackensack-nj/odor-removal/": {
@@ -1408,7 +1412,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/highland-park-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/highland-park-nj/odor-removal/": {
@@ -1480,7 +1484,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/hillside-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/hillside-nj/odor-removal/": {
@@ -1552,7 +1556,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/hoboken-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/hoboken-nj/odor-removal/": {
@@ -1624,7 +1628,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/irvington-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/irvington-nj/odor-removal/": {
@@ -1696,7 +1700,7 @@
   "published": "2026-07-11"
  },
  "/service-areas/jersey-city-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-11"
  },
  "/service-areas/jersey-city-nj/odor-removal/": {
@@ -1772,7 +1776,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/linden-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/linden-nj/odor-removal/": {
@@ -1844,7 +1848,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/livingston-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/livingston-nj/odor-removal/": {
@@ -1916,7 +1920,7 @@
   "published": "2026-07-11"
  },
  "/service-areas/manhattan-ny/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-11"
  },
  "/service-areas/manhattan-ny/odor-removal/": {
@@ -1988,7 +1992,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/maplewood-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/maplewood-nj/odor-removal/": {
@@ -2060,7 +2064,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/millburn-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/millburn-nj/odor-removal/": {
@@ -2132,7 +2136,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/montclair-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/montclair-nj/odor-removal/": {
@@ -2204,7 +2208,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/morristown-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/morristown-nj/odor-removal/": {
@@ -2284,7 +2288,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/new-brunswick-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/new-brunswick-nj/odor-removal/": {
@@ -2364,7 +2368,7 @@
   "published": "2026-07-11"
  },
  "/service-areas/newark-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-11"
  },
  "/service-areas/newark-nj/odor-removal/": {
@@ -2436,7 +2440,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/north-bergen-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/north-bergen-nj/odor-removal/": {
@@ -2508,7 +2512,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/paramus-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/paramus-nj/odor-removal/": {
@@ -2580,7 +2584,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/parsippany-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/parsippany-nj/odor-removal/": {
@@ -2652,7 +2656,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/passaic-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/passaic-nj/odor-removal/": {
@@ -2724,7 +2728,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/paterson-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/paterson-nj/odor-removal/": {
@@ -2796,7 +2800,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/perth-amboy-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/perth-amboy-nj/odor-removal/": {
@@ -2868,7 +2872,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/piscataway-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/piscataway-nj/odor-removal/": {
@@ -2940,7 +2944,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/plainfield-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/plainfield-nj/odor-removal/": {
@@ -3012,7 +3016,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/rahway-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/rahway-nj/odor-removal/": {
@@ -3084,7 +3088,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/ridgewood-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/ridgewood-nj/odor-removal/": {
@@ -3156,7 +3160,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/roselle-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/roselle-nj/odor-removal/": {
@@ -3228,7 +3232,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/scotch-plains-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/scotch-plains-nj/odor-removal/": {
@@ -3308,7 +3312,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/somerville-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/somerville-nj/odor-removal/": {
@@ -3380,7 +3384,7 @@
   "published": "2026-07-11"
  },
  "/service-areas/springfield-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-11"
  },
  "/service-areas/springfield-nj/odor-removal/": {
@@ -3452,7 +3456,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/staten-island-ny/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/staten-island-ny/odor-removal/": {
@@ -3524,7 +3528,7 @@
   "published": "2026-07-11"
  },
  "/service-areas/summit-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-11"
  },
  "/service-areas/summit-nj/odor-removal/": {
@@ -3596,7 +3600,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/teaneck-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/teaneck-nj/odor-removal/": {
@@ -3668,7 +3672,7 @@
   "published": "2026-07-11"
  },
  "/service-areas/union-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-11"
  },
  "/service-areas/union-nj/odor-removal/": {
@@ -3748,7 +3752,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/wayne-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/wayne-nj/odor-removal/": {
@@ -3820,7 +3824,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/west-orange-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/west-orange-nj/odor-removal/": {
@@ -3892,7 +3896,7 @@
   "published": "2026-07-11"
  },
  "/service-areas/westfield-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-11"
  },
  "/service-areas/westfield-nj/odor-removal/": {
@@ -3964,7 +3968,7 @@
   "published": "2026-07-18"
  },
  "/service-areas/woodbridge-nj/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-18"
  },
  "/service-areas/woodbridge-nj/odor-removal/": {
@@ -4056,7 +4060,7 @@
   "published": "2026-07-11"
  },
  "/services/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-07-11"
  },
  "/services/odor-removal/": {

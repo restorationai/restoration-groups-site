@@ -6,6 +6,7 @@
  * pulled from the client's existing site.
  */
 import { brand } from "~/lib/brand";
+import { googleNameOr } from "~/lib/siteName";
 import { srcsetFor } from "~/lib/images";
 import { Phone } from "@lucide/astro";
 
@@ -23,7 +24,7 @@ const img = srcsetFor(src);
           sizes={img.srcset ? "(min-width:1024px) 50vw, 100vw" : undefined}
           width={img.width}
           height={img.height}
-          alt={`Two ${brand.displayName} technicians in protective suits beside a lettered company van on a New Jersey street`}
+          alt={`Two ${googleNameOr(brand.displayName)} technicians in protective suits beside a lettered company van on a New Jersey street`}
           loading="lazy"
           decoding="async"
           class="w-full h-auto rounded-xl shadow-2xl object-cover"

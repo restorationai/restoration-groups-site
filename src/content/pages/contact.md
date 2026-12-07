@@ -1,7 +1,7 @@
 ---
 archetype: "contact"
 title: "Contact The Restoration Group | 24/7 Restoration in NJ, NY & PA"
-h1: "Contact The Group"
+h1: "Contact The Restoration Group"
 meta_description: "Call (844) 808-8838 for 24/7 emergency restoration across NJ, NY & PA. Free estimates. Direct insurance billing."
 primary_keyword: "the restoration group contact"
 secondary_keywords: ["restoration company contact", "24/7 restoration phone", "emergency restoration near me"]

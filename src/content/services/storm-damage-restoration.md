@@ -1,8 +1,8 @@
 ---
 archetype: "service-landing"
-title: "24/7 Emergency Storm Damage Restoration in Kenilworth | The Restoration Group"
+title: "Home & Commercial Storm Damage Restoration in NJ, NY & PA | The Restoration Group"
 h1: "24/7 Emergency Storm Damage Restoration in Kenilworth"
-meta_description: "24/7 emergency storm damage restoration in Kenilworth and surrounding areas. IICRC-certified, insurance billing accepted. Call (844) 808-8838."
+meta_description: "Storm damage restoration for homes and businesses in NJ, NY & PA: tarping, board-up, water extraction and drying. IICRC-certified, 24/7. Call (844) 808-8838."
 primary_keyword: "storm damage restoration kenilworth"
 secondary_keywords: ["hurricane damage cleanup", "tornado damage cleanup", "tree damage cleanup", "storm cleanup services", "severe weather damage repair"]
 search_intent: "local_emergency"

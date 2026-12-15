@@ -263,6 +263,14 @@
   "modified": "2026-12-14",
   "published": "2026-07-11"
  },
+ "/service-areas/airmont-ny/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/airmont-ny/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/avenel-nj/": {
   "modified": "2026-12-14",
   "published": "2026-09-20"
@@ -563,6 +571,18 @@
   "modified": "2026-12-14",
   "published": "2026-09-20"
  },
+ "/service-areas/carteret-nj/basement-flooding-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-20"
+ },
+ "/service-areas/carteret-nj/flood-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-20"
+ },
+ "/service-areas/carteret-nj/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-20"
+ },
  "/service-areas/carteret-nj/water-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-09-20"
@@ -571,9 +591,21 @@
   "modified": "2026-12-14",
   "published": "2026-09-20"
  },
+ "/service-areas/chatham-nj/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-20"
+ },
  "/service-areas/chatham-nj/water-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-09-20"
+ },
+ "/service-areas/chestnut-ridge-ny/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/chestnut-ridge-ny/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/clark-nj/": {
   "modified": "2026-12-14",
@@ -1743,6 +1775,34 @@
   "modified": "2026-12-14",
   "published": "2026-07-11"
  },
+ "/service-areas/kenilworth-nj/basement-flooding-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-07-11"
+ },
+ "/service-areas/kenilworth-nj/burst-pipe-repair/": {
+  "modified": "2026-12-15",
+  "published": "2026-07-11"
+ },
+ "/service-areas/kenilworth-nj/flood-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-07-11"
+ },
+ "/service-areas/kenilworth-nj/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-07-11"
+ },
+ "/service-areas/lansdale-pa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lansdale-pa/commercial-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lansdale-pa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/linden-nj/": {
   "modified": "2026-12-14",
   "published": "2026-07-18"
@@ -2175,6 +2235,14 @@
   "modified": "2026-12-14",
   "published": "2026-07-18"
  },
+ "/service-areas/montebello-ny/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/montebello-ny/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/morristown-nj/": {
   "modified": "2026-12-14",
   "published": "2026-07-18"
@@ -2327,13 +2395,81 @@
   "modified": "2026-12-14",
   "published": "2026-07-18"
  },
+ "/service-areas/new-hempstead-ny/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-hempstead-ny/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/new-providence-nj/": {
   "modified": "2026-12-14",
+  "published": "2026-09-20"
+ },
+ "/service-areas/new-providence-nj/mold-remediation/": {
+  "modified": "2026-12-15",
   "published": "2026-09-20"
  },
  "/service-areas/new-providence-nj/water-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-09-20"
+ },
+ "/service-areas/new-york-ny/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-york-ny/biohazard-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-york-ny/burst-pipe-repair/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-york-ny/commercial-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-york-ny/emergency-board-up-tarping/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-york-ny/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-york-ny/fire-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-york-ny/flood-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-york-ny/mold-inspection-testing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-york-ny/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-york-ny/sewage-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-york-ny/smoke-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-york-ny/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-york-ny/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/newark-nj/": {
   "modified": "2026-12-14",
@@ -2406,6 +2542,30 @@
  "/service-areas/newark-nj/water-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-07-11"
+ },
+ "/service-areas/norristown-pa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/norristown-pa/basement-flooding-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/norristown-pa/flood-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/norristown-pa/mold-inspection-testing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/norristown-pa/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/norristown-pa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/north-bergen-nj/": {
   "modified": "2026-12-14",
@@ -2767,6 +2927,14 @@
   "modified": "2026-12-14",
   "published": "2026-07-18"
  },
+ "/service-areas/perkasie-pa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/perkasie-pa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/perth-amboy-nj/": {
   "modified": "2026-12-14",
   "published": "2026-07-18"
@@ -2838,6 +3006,70 @@
  "/service-areas/perth-amboy-nj/water-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-07-18"
+ },
+ "/service-areas/philadelphia-pa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/basement-flooding-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/biohazard-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/burst-pipe-repair/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/commercial-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/crawl-space-encapsulation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/emergency-board-up-tarping/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/fire-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/flood-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/mold-inspection-testing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/odor-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/sewage-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/philadelphia-pa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/piscataway-nj/": {
   "modified": "2026-12-14",
@@ -2938,6 +3170,10 @@
  "/service-areas/plainfield-nj/contents-restoration-pack-out/": {
   "modified": "2026-12-14",
   "published": "2026-08-29"
+ },
+ "/service-areas/plainfield-nj/crawl-space-encapsulation/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/plainfield-nj/emergency-board-up-tarping/": {
   "modified": "2026-12-14",
@@ -3379,6 +3615,10 @@
   "modified": "2026-12-14",
   "published": "2026-08-29"
  },
+ "/service-areas/springfield-nj/crawl-space-encapsulation/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/springfield-nj/emergency-board-up-tarping/": {
   "modified": "2026-12-14",
   "published": "2026-07-11"
@@ -3791,6 +4031,14 @@
   "modified": "2026-12-14",
   "published": "2026-07-18"
  },
+ "/service-areas/wesley-hills-ny/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/wesley-hills-ny/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/west-orange-nj/": {
   "modified": "2026-12-14",
   "published": "2026-07-18"
@@ -3890,6 +4138,10 @@
  "/service-areas/westfield-nj/contents-restoration-pack-out/": {
   "modified": "2026-12-14",
   "published": "2026-08-29"
+ },
+ "/service-areas/westfield-nj/crawl-space-encapsulation/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/westfield-nj/emergency-board-up-tarping/": {
   "modified": "2026-12-14",

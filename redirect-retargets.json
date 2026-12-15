@@ -23,12 +23,6 @@
   "why": "dead-target heal (backfill)",
   "at": "2026-10-03"
  },
- "/service-areas/carteret-nj/basement-flood-cleanup": {
-  "planned": "/service-areas/carteret-nj/basement-flooding-cleanup/",
-  "now": "/service-areas/carteret-nj/water-damage-restoration/",
-  "why": "dead-target heal (backfill)",
-  "at": "2026-10-03"
- },
  "/service-areas/carteret-nj/contents-restoration-storage": {
   "planned": "/service-areas/carteret-nj/contents-restoration-pack-out/",
   "now": "/service-areas/carteret-nj/water-damage-restoration/",

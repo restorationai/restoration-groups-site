@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "4bb48a494287ba6f1033c9b4bef5e2819a760913d55038149f465a69c577cb9e",
+  "subject": "three branded Restoration Group vans",
+  "box": [
+    0.2701,
+    0.23,
+    0.9469,
+    0.78
+  ],
+  "fits": true,
+  "whole": false,
+  "aspect": 1.35,
+  "rect": [
+    339,
+    0,
+    1376,
+    768
+  ],
+  "keep_top": 0.8
+}

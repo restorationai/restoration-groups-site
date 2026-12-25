@@ -85,14 +85,14 @@ export const brand = {
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "4.8",
-  gbpReviewCount: "178",
+  gbpReviewCount: "179",
   gbpReviews: [
+    { author: "Katie", rating: 5, text: "Very happy with the work from The Restoration Group. They were courteous , professional, and kept the work space nice and clean during and after services. I would definitely recommend.", when: "December 2026" },
     { author: "Zacharias", rating: 5, text: "We had sewage flooding from our basement bathroom and Restoration Group showed up within the hour late in the night and followed-up with getting everything professionally cleaned the next morning. Very professional and exceptional customer service.", when: "December 2026" },
     { author: "Steve", rating: 5, text: "Men were very professional, did an exceptinal job cleaning up and very punctual and fast.. definitely would recommend.The office staff also kept us updated through the process.", when: "December 2026" },
     { author: "Marco", rating: 5, text: "We had a leak in the 2nd floor bathtub that caused damage in that room and in the ceiling and wall in the room below it. The insurance company recommended the Restoration Group to do the initial work - remove tiling, walls, ceiling, etc., then treat for mold, then dry everything, and then clean up…", when: "December 2026" },
     { author: "Ashley", rating: 5, text: "Came quickly, everyone was very friendly and professional.", when: "December 2026" },
     { author: "Rina", rating: 5, text: "The Restoration Group was great in communicating each step of my remediation process and they always kept to the window of time we agreed on for being on site. Thank you Restoration Group!", when: "November 2026" },
-    { author: "Kimberly", rating: 5, text: "They were quick thorough and patient with all my questions.", when: "November 2026" },
   ] as { author: string; rating: number; text: string; when: string }[],
   tagline: "24/7 water, fire & mold damage restoration across New Jersey.",
   ctaLabel: "24/7 Emergency Line",

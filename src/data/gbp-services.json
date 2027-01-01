@@ -3,6 +3,7 @@
     "Water Heater Flood Cleanup"
   ],
   "basement-flooding-cleanup": [
+    "Basement Dehumidification",
     "Basement Flood Cleanup",
     "Flooded Basement Cleanup"
   ],
@@ -22,7 +23,10 @@
   ],
   "emergency-board-up-tarping": [
     "Emergency Board Up",
-    "Emergency Tarping"
+    "Emergency Roof Tarp",
+    "Emergency Roof Tarping",
+    "Emergency Tarping",
+    "Window Board Up"
   ],
   "emergency-water-removal": [
     "24/7 Emergency Water Cleanup",
@@ -64,6 +68,7 @@
     "Crawl Space Mold Remediation",
     "Crawl Space Mold Removal",
     "Emergency Mold Removal",
+    "HEPA Vacuuming",
     "Mold Cleaning",
     "Mold Damage Restoration",
     "Mold Inspection and Remediation",
@@ -97,6 +102,9 @@
     "Storm & Wind Damage Restoration",
     "Storm Damage Restoration/Cleanup",
     "Wind Damage Repair"
+  ],
+  "trauma-scene-cleanup": [
+    "Crime Scene Cleanup"
   ],
   "water-damage-restoration": [
     "Basement Water Extraction",
